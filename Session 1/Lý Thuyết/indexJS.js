@@ -1,0 +1,1 @@
+alert("Học kiến thức cơ bản")

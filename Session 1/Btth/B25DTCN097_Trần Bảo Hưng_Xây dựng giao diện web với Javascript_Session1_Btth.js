@@ -1,0 +1,18 @@
+let bookName = prompt("mời nhập tên sách").trim().toUpperCase();
+let bookAuthor = prompt("mời nhập tên tác giả");
+let year = +prompt("nhập năm xuất bản");
+let bookId= bookAuthor.slice(0,3) + year + (Math.floor(Math.random()*1000)+1);
+let price = parseFloat(prompt("nhập giá sách"));
+let quantity = +prompt("nhập số lượng sách");
+let currentYear = new Date().getFullYear();
+let bookAge = currentYear - year;
+let total = price * quantity;
+let shelfNumber = Math.floor(Math.random()*10)+1;
+console.log("--- PHIẾU NHẬP KHO ---");
+console.log(`Mã sách: ${bookId.toUpperCase()}`);
+console.log(`Tên sách: ${bookName.toUpperCase()}`);
+console.log(`Tác giả: ${bookAuthor.toUpperCase()}`);
+console.log(`Năm xuất bản: ${year}`);
+console.log(`Tuổi sách: ${bookAge} năm`);
+console.log(`Tổng giá trị: ${total} VNĐ`);
+console.log(`Ngăn kệ gợi ý: Kệ số ${shelfNumber}`);
